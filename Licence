@@ -1,0 +1,88 @@
+GOVERNMENT-FREE, NON-COMMERCIAL ENGINEERING LICENSE (GFNC-1.0)
+
+Copyright (c) 2019-2026 Shreenivas D ("Licensor")
+Repository: [GITHUB REPOSITORY URL]
+Permission requests: [CONTACT EMAIL OR GITHUB ISSUES LINK]
+
+This license applies to all text, drawings, schematics, diagrams, images,
+specifications and other materials in this repository (the "Work").
+
+1. DEFINITIONS
+
+"Government Entity" means:
+(a) the national government of any sovereign country, and any ministry,
+    department, agency or armed force of it;
+(b) any state, provincial, regional, municipal or local government, and any
+    department or agency of it; and
+(c) any body that is wholly owned or controlled by a government described in
+    (a) or (b) and that carries out public functions, including public
+    railways, public transport authorities, public utilities, and public
+    infrastructure authorities.
+
+"Commercial Use" means any use of the Work, or anything derived from it,
+by or for a person or organisation that is not a Government Entity, in a way
+that is intended to produce revenue, profit or other commercial advantage.
+This includes selling, licensing, sublicensing, bundling in a product or
+service, using in paid consulting, or using in a bid, tender or proposal for
+commercial gain.
+
+2. GRANT TO GOVERNMENT ENTITIES
+
+Subject to the conditions below, the Licensor grants every Government Entity
+in every country a worldwide, royalty-free, non-exclusive, perpetual license
+to read, copy, adapt, implement, build upon and use the Work for its public
+functions, at no charge and without needing to ask permission.
+
+A contractor engaged by a Government Entity may use the Work solely to carry
+out that Government Entity's project under its contract. The contractor gets
+no right to use the Work for any other customer, product or project.
+
+3. CONDITIONS
+
+(a) Attribution. Every copy, adaptation, publication or project document that
+    uses the Work must credit "Shreenivas D" and give the repository link
+    above.
+(b) Notices. This license text and the copyright notice must stay with every
+    copy of the Work that is redistributed.
+(c) No sale. The Work may not be sold, and adaptations of it may not be sold
+    or licensed to anyone other than a Government Entity, except as allowed
+    under section 2 for contractors.
+(d) Changes. Adaptations must be marked as changed and must not suggest that
+    the Licensor endorses them or took part in them.
+
+4. NO OTHER USE WITHOUT PERMISSION
+
+Anyone who is not a Government Entity may read the Work for personal
+information and may quote short excerpts with attribution. All other use,
+including all Commercial Use, requires the Licensor's prior written
+permission, which the Licensor may refuse or grant on commercial terms.
+Requests go to the contact address above.
+
+5. NOTICE ABOUT IDEAS
+
+This license governs the Work as a document and as a set of design files. It
+does not, and cannot, claim ownership of the underlying ideas, which the
+Licensor has chosen not to patent. The Licensor publishes the dates of first
+public disclosure in this repository as a record of authorship and to
+establish prior art. The Licensor asks that anyone who builds on these ideas
+give credit and, where commercial, seek permission as described above.
+
+6. TERMINATION
+
+Rights under this license end automatically for anyone who breaches it.
+Rights are restored if the breach is corrected within 30 days of notice from
+the Licensor.
+
+7. NO WARRANTY, NO LIABILITY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. These are
+conceptual engineering proposals and have not been certified, tested or
+approved for construction. The user is solely responsible for independent
+engineering verification, safety analysis and regulatory approval before any
+implementation. To the fullest extent permitted by law, the Licensor is not
+liable for any claim, loss or damage arising from use of the Work.
+
+8. GOVERNING TERMS
+
+If any part of this license is unenforceable in a jurisdiction, the rest
+remains in effect in that jurisdiction.
