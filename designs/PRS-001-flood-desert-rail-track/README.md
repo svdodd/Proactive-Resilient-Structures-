@@ -83,7 +83,7 @@ The following posts on X by @SVDODD establish the dates of first public disclosu
 
 | Date | Post |
 |---|---|
-| 20 February 2023 | Question to a Chinese project engineering team on why desert railways had not used a 3D-printed hollow retaining wall for sand, with SG or cast iron as a cheap alternative for the bearing strength of a track locked to the retaining wall. Link: https://x.com/SVDODD/status/1627728835985698817?a=9DQveaN89EM6yVtmGkI&s=19 |
+| 20 February 2023 | Question to a Chinese project engineering team on why desert railways had not used a 3D-printed hollow retaining wall for sand, with SG or cast iron as a cheap alternative for the bearing strength of a track locked to the retaining wall. Link: [post on X](https://x.com/SVDODD/status/1627728835985698817) |
 | 1 October 2024, 10:01 | "Reliable rail tracks, for flood & deserts. #3dprinted. Utility tunnels on both sides, connected by SG Iron girders (good tensile & compression, tough, non-corrosive). Track rests on top of girders. This prevents trespassing (human, animal's) sinking." Post 33 of a thread, with the schematic above, tagged to the Andhra Pradesh CMO's office and 9 others. Link: *to be added* |
 
 ## 9. Status and notice
