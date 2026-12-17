@@ -16,6 +16,8 @@ The material collects designs and proposals published by Shreenivas D on X (sinc
 | ID | Design | Status |
 |---|---|---|
 | [PRS-001](designs/PRS-001-flood-desert-rail-track/README.md) | Flood-proof and desert rail track between utility tunnels | Concept |
+| [PRS-002](designs/PRS-002-autonomous-utility-robot/README.md) | Autonomous underground robot for India's utility networks | Concept |
+| [PRS-003](designs/PRS-003-amaravati-resilient-buildings/README.md) | Resilient buildings for Amaravati on low-bearing soil | Concept |
 
 More are planned. See the [roadmap](docs/ROADMAP.md) and the [repository conventions](docs/CONVENTIONS.md).
 

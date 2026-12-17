@@ -51,7 +51,7 @@ Track laid on the ground depends on the soil under it. That soil can be lost to 
 
 The author proposes that an autonomous underground robot of the BADGER type be extended to build the integrated structure.
 
-BADGER was an EU Horizon 2020 research project (2017 to 2020), coordinated by Universidad Carlos III de Madrid, with a German partner, Tracto-Technik. Its total project cost was EUR 3.7 million. It was designed for tunnels and underground utility piping: drilling, navigating and building networks of bores and pipelines. Building the integrated tunnel, girder and damper structure described here is the proposed extension and has not been demonstrated. [Source: CORDIS](https://cordis.europa.eu/project/id/731968)
+BADGER was an EU Horizon 2020 research project (2017 to 2020), coordinated by Universidad Carlos III de Madrid, with a German partner, Tracto-Technik. Its total project cost was EUR 3.7 million. It was designed for tunnels and underground utility piping: drilling, navigating and building networks of bores and pipelines. Building the integrated tunnel, girder and damper structure described here is the proposed extension and has not been demonstrated. The wider proposal for this robot is in [PRS-002](../PRS-002-autonomous-utility-robot/README.md). [Source: CORDIS](https://cordis.europa.eu/project/id/731968)
 
 ## 5. Conditions for implementation
 
